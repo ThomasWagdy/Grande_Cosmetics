@@ -87,4 +87,8 @@ SKU · Product type · Supplier name · Shipping carriers · Transportation mode
 ### Analysis
 ![Analysis](./Grande_Cosmetics/Analysis.png)
 
+## Author
+**Thomas Wagdy** — Data Analyst
 
+- GitHub: [ThomasWagdy](https://github.com/ThomasWagdy)
+- LinkedIn: [thomas-wagdy](https://www.linkedin.com/in/thomas-wagdy-2355653b3/)
